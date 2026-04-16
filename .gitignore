@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Environment (do not commit secrets)
+.env
+.env.local
+.env.*.local
+
+# Build / cache
+dist/
+build/
+coverage/
+.vite/
+
+# Local tooling
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
